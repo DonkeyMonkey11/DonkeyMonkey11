@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="150" viewBox="0 0 900 150" role="img">
+<title>DonkeyMonkey11 GitHub stats</title>
+<rect x="0.5" y="0.5" width="899" height="149" rx="10" fill="#0B0B0F" stroke="#26262E"/>
+<rect x="0.5" y="0.5" width="899" height="3" rx="1.5" fill="#FF8C00" opacity="0.9"/>
+<text x="140" y="70" text-anchor="middle" fill="#FF8C00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="600">4</text>
+<text x="140" y="100" text-anchor="middle" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">public repos</text>
+<text x="346" y="70" text-anchor="middle" fill="#FF8C00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="600">1</text>
+<text x="346" y="100" text-anchor="middle" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">stars earned</text>
+<line x1="243" y1="42" x2="243" y2="120" stroke="#1E1E26"/>
+<text x="554" y="70" text-anchor="middle" fill="#FF8C00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="600">C++</text>
+<text x="554" y="100" text-anchor="middle" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">main language</text>
+<line x1="450" y1="42" x2="450" y2="120" stroke="#1E1E26"/>
+<text x="760" y="70" text-anchor="middle" fill="#FF8C00" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="34" font-weight="600">0</text>
+<text x="760" y="100" text-anchor="middle" fill="#8A8A96" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">followers</text>
+<line x1="657" y1="42" x2="657" y2="120" stroke="#1E1E26"/>
+<text x="36" y="132" fill="#4A4A55" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">snapshot · github.com/DonkeyMonkey11</text>
+</svg>
