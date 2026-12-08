@@ -55,18 +55,18 @@ asking me a single question.
 
 ### `~ selected work`
 
-**[my-topbar](https://github.com/DonkeyMonkey11/my-topbar)** — a Windows top bar built in
-Zebar: clock, now playing, volume, CPU and memory, GlazeWM workspaces and popups for
-monitor, calendar and world clock. HTML, CSS and a little JavaScript.
-<sub>`html · zebar · glazewm`</sub>
+- **[my-topbar](https://github.com/DonkeyMonkey11/my-topbar)** — a Windows top bar built
+  in Zebar: clock, now playing, volume, CPU and memory, GlazeWM workspaces, plus popups
+  for monitor, calendar and world clock. HTML, CSS and a little JavaScript.
+  <sub>`html · zebar · glazewm`</sub>
 
-**[zebar-config](https://github.com/DonkeyMonkey11/zebar-config)** — my working Zebar
-configuration: audio visualizer, Nerd Fonts and custom icon work.
-<sub>`c++ · zebar`</sub>
+- **[zebar-config](https://github.com/DonkeyMonkey11/zebar-config)** — my working Zebar
+  configuration: audio visualizer, Nerd Fonts and custom icon work.
+  <sub>`c++ · zebar`</sub>
 
-**[windhawk-config](https://github.com/DonkeyMonkey11/windhawk-config)** — backup of the
-Windhawk modules and tweaks that shape how Windows behaves for me.
-<sub>`c++ · windhawk`</sub>
+- **[windhawk-config](https://github.com/DonkeyMonkey11/windhawk-config)** — backup of the
+  Windhawk modules and tweaks that shape how Windows behaves for me.
+  <sub>`c++ · windhawk`</sub>
 
 ### `~ exploring`
 
