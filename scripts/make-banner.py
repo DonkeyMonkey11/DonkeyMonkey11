@@ -62,27 +62,23 @@ def font(name, size):
             continue
     return ImageFont.load_default()
 
-f_prompt = font(["consola.ttf", "cour.ttf"], 20)
 f_name = font(["consolab.ttf", "consola.ttf", "courbd.ttf"], 78)
 f_sub = font(["consola.ttf", "cour.ttf"], 24)
 f_small = font(["consola.ttf", "cour.ttf"], 18)
 
 x0 = ax + AV + 70
-d.text((x0, 118), "donkey@monkey:~$ whoami", font=f_prompt, fill=(120, 120, 135))
-# blinking-cursor style block
-d.rectangle([x0 + 262, 120, x0 + 272, 140], fill=ORANGE)
 
 # name with tight tracking, slight orange gradient
 name = "DONKEY MONKEY"
-y = 154
+y = 108
 for i, ch in enumerate(name):
     shade = 255 if i % 2 == 0 else 190
     col = (255, int(140 * (0.75 + 0.25 * (i / len(name)))), 0)
     d.text((x0, y), ch, font=f_name, fill=col)
     x0 += d.textlength(ch, font=f_name) + 1
 
-d.line([(ax + AV + 70, 268), (ax + AV + 610, 268)], fill=(60, 60, 70), width=2)
-d.text((ax + AV + 70, 284), "open source  ·  self-hosted  ·  autonomous agents", font=f_small, fill=(150, 150, 165))
+d.line([(ax + AV + 70, 236), (ax + AV + 610, 236)], fill=(60, 60, 70), width=2)
+d.text((ax + AV + 70, 252), "open source  ·  self-hosted  ·  autonomous agents", font=f_small, fill=(150, 150, 165))
 
 # bottom hairline
 d.line([(0, H - 4), (W, H - 4)], fill=(38, 38, 46))
@@ -91,5 +87,5 @@ for cx, cy, dx, dy in [(24, 24, 1, 1), (W - 24, 24, -1, 1), (24, H - 24, 1, -1),
     d.line([(cx, cy), (cx + 26 * dx, cy)], fill=ORANGE, width=2)
     d.line([(cx, cy), (cx, cy + 26 * dy)], fill=ORANGE, width=2)
 
-img.save(str(Path(__file__).resolve().parent.parent / "assets" / "banner-v2.png"), optimize=True)
+img.save(str(Path(__file__).resolve().parent.parent / "assets" / "banner-v3.png"), optimize=True)
 print("banner ok", img.size)
