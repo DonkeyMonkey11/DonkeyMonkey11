@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png?v=2" alt="Donkey Monkey — artificial intelligence, open source, automation" width="100%" />
+  <img src="assets/banner-v2.png" alt="Donkey Monkey — artificial intelligence, open source, automation" width="100%" />
 </p>
 
 <p align="center">

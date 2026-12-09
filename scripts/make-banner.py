@@ -91,5 +91,5 @@ for cx, cy, dx, dy in [(24, 24, 1, 1), (W - 24, 24, -1, 1), (24, H - 24, 1, -1),
     d.line([(cx, cy), (cx + 26 * dx, cy)], fill=ORANGE, width=2)
     d.line([(cx, cy), (cx, cy + 26 * dy)], fill=ORANGE, width=2)
 
-img.save(str(Path(__file__).resolve().parent.parent / "assets" / "banner.png"), optimize=True)
+img.save(str(Path(__file__).resolve().parent.parent / "assets" / "banner-v2.png"), optimize=True)
 print("banner ok", img.size)
